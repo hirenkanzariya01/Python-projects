@@ -153,14 +153,14 @@ while True:
             print("\nSalary Comparison:")
 
             if staff1 < staff2:
-                print(staff1.name, "has a lower salary than", staff2.name)
+                print(staff1.name, "has a lower salary than ", staff2.name)
             elif staff1 > staff2:
-                print(staff1.name, "has a higher salary than", staff2.name)
+                print(staff1.name, "has a higher salary than ", staff2.name)
             else:
-                print(staff1.name, "and", staff2.name, "have the same salary.")
+                print(staff1.name, " and ", staff2.name, "have the same salary.")
 
         else:
-            print("Employee ID not found!")
+            print("Employee ID not found")
 
     elif choice == "6":
         print("Exiting the system....")
